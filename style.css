@@ -1,0 +1,21 @@
+div
+{
+    transition: all 1s ease-in-out;
+    display: inline-flex;
+    position: absolute;
+}
+
+.visible
+{
+    opacity: 1;
+}
+
+.hidden
+{
+    opacity: 0;
+}
+
+#outer
+{
+    position: relative;
+}
