@@ -8,21 +8,60 @@
     <title>Document</title>
 </head>
 <body>
-    <div>
-        <div id="first_div" class="visible">
-            <p style="font-size: 200px;"> TEST MESSAGE </p>
+    <div class="header">
+
+        <!-- Image -->
+        <div> 
+            <a class="navbar-image" href="index.html">S&M Hotel Management</a>
         </div>
 
-        <div id="second_div" class="hidden">
-            <p style="font-size: 200px;"> TEST MESSAGE TWO </p>
+        <!-- User Navbar -->
+        <div class="user-navbar hidden overlapping">
+            <!-- Reservations -->
+            <div class="dropdown"> 
+
+                <button class="dropdown-button">Reservations
+                    <i class="fa fa-caret-down"></i>
+                </button>
+
+                <div class="dropdown-content">
+                    <a href="Pages/User/user-book-reservations.html">Book New Reservation</a>
+                    <a href="Pages/User/user-show-reservations.html">Show Reservations</a>
+                </div>
+            </div>
+
+            <!-- Settings -->
+            <div class="settings-button">
+                <a href="Pages/User/user-settings.html">⚙️</a>
+            </div>
         </div>
 
-    </div>
+        <!-- Admin Navbar -->
+        <div class="admin-navbar visible overlapping">
+
+            <!-- Hotels -->
+            <div class="navbar-button">
+                <a href="Pages/Admin/admin-manage-hotels.html">Manage Hotels</a>
+            </div>
+
+            <!-- Reservations -->
+            <div class="navbar-button">
+                <a href="Pages/Admin/admin-manage-reservations.html">Manage Reservations</a>
+            </div>
+
+            <!-- Users -->
+            <div class="navbar-button">
+                <a href="Pages/Admin/admin-manage-users.html">Manage Users</a>
+            </div>
+
+            <!-- Reservations -->
+            <div class="navbar-button">
+                <a href="Pages/Admin/admin-manage-rooms.html">Manage Rooms</a>
+            </div>
+
+        </div>
 
 
-    <div id="outer">
-        <button id="buttonToPress" onclick="PressedButton()">Press</button>
-        <button id="buttonToPress" onclick="PressedButton2()">Press As wEll</button>
     </div>
 
 </body>

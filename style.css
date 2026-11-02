@@ -1,21 +1,43 @@
-div
+/*div
 {
     transition: all 1s ease-in-out;
-    display: inline-flex;
-    position: absolute;
-}
+
+} */
 
 .visible
 {
     opacity: 1;
+    pointer-events: all;
 }
 
 .hidden
 {
     opacity: 0;
+    pointer-events: none;
+}
+
+.overlapping
+{
+    display: inline-flex;
+    position: absolute;
+}
+
+.login-form
+{
+    width: fit-content;
+    display: block;
+    margin: 0 auto;
+}
+
+.register-form
+{
+    width: fit-content;
+    display: block;
+    margin: 0 auto;
 }
 
 #outer
 {
     position: relative;
 }
+
