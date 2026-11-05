@@ -1,18 +1,10 @@
-
-function PressedButton()
+function loadNavbar()
 {
-    document.getElementById("first_div").classList.add("hidden");
-    document.getElementById("first_div").classList.remove("visible");
-
-    document.getElementById("second_div").classList.add("visible");
-    document.getElementById("second_div").classList.remove("hidden");
-}
-
-function PressedButton2()
-{
-    document.getElementById("first_div").classList.add("visible");
-    document.getElementById("first_div").classList.remove("hidden");
-
-    document.getElementById("second_div").classList.add("hidden");
-    document.getElementById("second_div").classList.remove("visible");
+    fetch("navbar.html")
+        .then(response => response.text())
+        .then(data => 
+        {
+            document.getElementById("navbar-container").innerHTML = data;
+        })
+        .catch(error => console.error("Error trying to load navbar:", error));
 }
