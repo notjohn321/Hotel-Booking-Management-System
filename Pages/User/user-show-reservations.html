@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+        <!-- Branding -->
+        <a class="navbar-brand navbar-button" href="../../index.html">S&M Hotel Management</a>
+
+        <!-- User Navbar -->
+        <div class="user-navbar visible overlapping">
+            <!-- Reservations -->
+            <div class="dropdown"> 
+                <button class="dropdown-button">Reservations</button>
+                <div class="dropdown-content">
+                    <a href="user-book-reservations.html">Book New Reservation</a>
+                    <a href="user-show-reservations.html">Show Reservations</a>
+                </div>
+            </div>
+            <!-- Settings -->
+            <div class="settings-button">
+                <a href="user-settings.html">⚙️</a>
+            </div>
+        </div>
+    </div>
+    <div class="heading">
+        <h1> Current Reservations </h1>
+    </div>
+
+    <div class="body">
+        <table>
+            <thead>
+                <tr>
+                    <th>Guest Name</th>
+                    <th>Guest Telephone Number</th>
+                    <th>Number of Guests</th>
+                    <th>Hotel Name</th>
+                    <th>Room ID</th>
+                    <th>Room Type</th>
+                    <th>Booking Start Date</th>
+                    <th>Booking End Date</th>
+                    <th colspan="2">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John Doe</td>
+                    <td>123-456-7890</td>
+                    <td>2</td>
+                    <td>Grand Hotel</td>
+                    <td>R00-00-01</td>
+                    <td>Standard</td>
+                    <td>2023-10-01</td>
+                    <td>2023-10-05</td>
+                    <td><button>Edit</button></td>
+                    <td><button>Delete</button></td>
+                </tr>
+                <tr>
+                    <td>Jane Smith</td>
+                    <td>098-765-4321</td>
+                    <td>1</td>
+                    <td>Grand Hotel</td>
+                    <td>R00-00-02</td>
+                    <td>Deluxe</td>
+                    <td>2023-10-01</td>
+                    <td>2023-10-05</td>
+                    <td><button>Edit</button></td>
+                    <td><button>Delete</button></td>
+                </tr>
+                <tr>
+                    <td>John Doe</td>
+                    <td>123-456-7890</td>
+                    <td>2</td>
+                    <td>Grand Hotel</td>
+                    <td>R00-00-01</td>
+                    <td>Standard</td>
+                    <td>2023-10-01</td>
+                    <td>2023-10-05</td>
+                    <td><button>Edit</button></td>
+                    <td><button>Delete</button></td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <colgroup>
+                        <td colspan="10"><button>Add New Reservation</button></td>
+                    </colgroup>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="pagination">
+            <a href="#">&laquo;</a>
+            <a href="#">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">4</a>
+            <a href="#">&raquo;</a>
+        </div>
+    </div>
+</body>
+</html>

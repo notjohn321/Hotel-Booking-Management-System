@@ -148,6 +148,7 @@ td button:active
     text-align: center;
     width: 150px;
     height:75px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .dropdown-button:hover
@@ -218,18 +219,13 @@ td button:active
     height:75px;
     padding: 0 20px;
     background-color: #57cff4;
-}
-
-.navbar-button a
-{
-    display: flex;
+    align-items: center;
+    display: inline-flex;
     text-decoration: none;
-    font-size: 16px;
-    justify-content: center;
-    height: 100%;
-    width: 100%;
-    flex-wrap:wrap;
-    align-content: center;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
 }
 
 .navbar-button:hover
