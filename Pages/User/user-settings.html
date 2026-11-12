@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+        <!-- Branding -->
+        <a class="navbar-brand navbar-button" href="../../index.html">S&M Hotel Management</a>
+
+        <!-- User Navbar -->
+        <div class="user-navbar visible overlapping">
+            <!-- Reservations -->
+            <div class="dropdown"> 
+                <button class="dropdown-button">Reservations</button>
+                <div class="dropdown-content">
+                    <a href="user-book-reservations.html">Book New Reservation</a>
+                    <a href="user-show-reservations.html">Show Reservations</a>
+                </div>
+            </div>
+            <!-- Settings -->
+            <div class="settings-button">
+                <a href="user-settings.html">⚙️</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="heading">
+        <h1> Accessibility Settings </h1>
+    </div>
+
+    <div class="body">
+        <form>
+            <fieldset>
+                <legend>Text Options</legend>
+
+                <label for="font-size">Font Size:</label>
+                <input type="range" id="font-size" name="font-size" min="1" max="60" step="1" value="16">
+                <output for="font-size" id="font-size-output">16</output>px
+
+                <label for="text-weight">Text Weight:</label>
+                <input type="range" id="text-weight" name="text-weight" min="100" max="900" step="100" value="400">
+                <output for="text-weight" id="text-weight-output">400</output>
+
+                <label for="spacing">Spacing:</label>
+                <input type="range" id="spacing" name="spacing" min="0" max="100" step="1" value="10">
+                <output for="spacing" id="spacing-output">10</output>px
+
+                <label for="font-family">Font:</label>
+                <select id="font-family" name="font-family">
+                    <option value="Serif">Serif</option>
+                    <option value="Sans-Serif">Sans-Serif</option>
+                    <option value="Arial">Arial</option>
+                    <option value="Monospace">Monospace</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Color Options</legend>
+
+                <label for="text-color">Text Color:</label>
+                <input type="color" id="text-color" name="text-color" value="#000000">
+
+                <label for="background-color">Background Color:</label>
+                <input type="color" id="background-color" name="background-color" value="#ffffff">
+
+                <label for="nav-bar-color">Navbar Color:</label>
+                <input type="color" id="nav-bar-color" name="nav-bar-color" value="#4eafcd">
+
+                <label for="table-color">Table Color:</label>
+                <input type="color" id="table-color" name="table-color" value="#4eafcd">
+
+                <label for="table-background-primary-color">Table Background Color (Primary):</label>
+                <input type="color" id="table-background-primary-color" name="table-background-primary-color" value="#f3f3f3">
+
+                <label for="table-background-secondary-color">Table Background Color (Secondary):</label>
+                <input type="color" id="table-background-secondary-color" name="table-background-secondary-color" value="#dddddd">
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
