@@ -12,20 +12,20 @@
             <fieldset>
                 <legend>Register</legend>
 
-                <label for="username">Username:</label>
-                <input type="text" id="register-username-input" name="username" required="true" pattern="^[a-zA-Z0-9_]{3,20}$">
+                <label class="form-label" for="username">Username:</label>
+                <input class="form-text-input" type="text" id="register-username-input" name="username" required="true" pattern="^[a-zA-Z0-9_]{3,20}$">
                 <p>Username must be between 3 and 20 characters. May only contain letters, numbers, and underscores.</p>
 
 
-                <label for="password">Password:</label>
-                <input type="password" id="register-password-input" name="password" required="true" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$">
+                <label class="form-label" for="password">Password:</label>
+                <input class="form-text-input" type="password" id="register-password-input" name="password" required="true" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$">
                 <p>Password must be at least 8 characters long. Must include at least one lowercase letter, one uppercase letter, one digit, and one special character (@$!%*?&).</p>
 
-                <label for="confirm-password">Confirm Password:</label>
-                <input type="password" id="register-confirm-password-input" name="confirm-password" required="true" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$">
+                <label class="form-label" for="confirm-password">Confirm Password:</label>
+                <input class="form-text-input" type="password" id="register-confirm-password-input" name="confirm-password" required="true" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$">
                 <p>Passwords must match.</p>
 
-                <input type="submit">
+                <input class="form-button" type="submit">
             </fieldset>
         </form>
     </div>

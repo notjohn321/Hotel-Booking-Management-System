@@ -253,6 +253,7 @@ td button:active
 
 .login-form
 {
+    font-family: Arial, Helvetica, sans-serif;
     width: fit-content;
     display: block;
     margin: 0 auto;
@@ -260,9 +261,72 @@ td button:active
 
 .register-form
 {
+    font-family: Arial, Helvetica, sans-serif;
     width: fit-content;
     display: block;
     margin: 0 auto;
+}
+
+.form-label
+{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-text-input
+{
+    transition: border-color 0.1s ease, box-shadow 0.1s ease;
+    width: 300px;
+    max-width: 100%;
+    padding: 10px 20px 10px 20px;
+    font-size: 16px;
+    line-height: 1.4;
+    border-radius: 11px;
+    box-shadow: 0 3px 8px #0000000f;
+    color: #111827;
+    background: #ffffff;
+    border: 2.5px solid #d1d5db;
+    margin-bottom: 10px;
+}
+
+.form-text-input:focus
+{
+    outline: none;
+    border-color: #7a7575;
+    box-shadow: 0 3px 8px #0000000f, 0 0 0 1.5px #7a757559;
+}
+
+.form-button
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    padding: 0 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    text-decoration: none;
+    color: #000000;
+    background: #fafaf8;
+    border: 2px solid #cccccc;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.form-button:hover
+{
+    background: #f0efec;
+    color: #222222;
+}
+
+.form-button:active
+{
+    background: #c4c2be;
 }
 
 /* IDs */
