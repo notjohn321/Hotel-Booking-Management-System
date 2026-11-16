@@ -1,29 +1,65 @@
+/* Accessibility */
+:root 
+{
+    --font-size: 16px;
+    --text-weight: 400;
+    --spacing: 0px;
+    --font-family: Arial;
+
+    --text-color: #000000;
+    --background-color: #fcfbfb6c;
+    --navbar-color: #57cff4;
+    --table-color: #57cff4;
+    --table-primary: #f8f6f6;
+    --table-secondary: #dddddd;
+
+    --dropdown-color: #ffffff;
+    --dropdown-hover-color: #ddd;
+    --hover-color: #4eafcd;
+    --active-color: #4497b0;
+}
+
 /* Table Styling */
 table
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     width: 100%;
     border-collapse: collapse;
     border: 2px solid #000000;
     margin: 25px 0;
-    font-size: 15px;
     min-width: 400px;
     border-radius: 5px 5px 0 0;
     overflow: hidden;
     box-shadow: 0 0 20px #00000026;
 }
 
-thead
+thead tr
 {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #57cff4;
-    color: #000000;
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--table-color);
+
     text-align: center;
-    font-weight: 900;
     height:40px;
 }
 
 tfoot
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     width:100%;
     display:flex;
     justify-content: center;
@@ -33,64 +69,109 @@ tfoot
 
 tr
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--table-primary);
+
     border-bottom: 1px solid #dddddd;
     text-align: center;
 }
 
 tr:nth-of-type(even)
 {
-    background-color: #f3f3f3;
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--table-secondary);
 }
 
 td
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     padding: 12px 15px;
     text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 td button
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     transition: all 0.1s ease-in-out;
-    background-color: #57cff4;
+    background-color: var(--table-color);
     border: none;
-    color: #000000;
     padding: 5px 10px;
     border-radius: 10px;
     text-align: center;
     text-decoration: none;
     display: inline-block;
-    font-size: 16px;
     width: 100%;
 }
 
 td button:hover
 {
-    background-color: #4eafcd;
+    background-color: var(--hover-color);
 }
 
 td button:active
 {
-    background-color: #4497b0;
+    background-color: var(--active-color);
+}
+
+/* Body */
+body
+{
+    background-color: var(--background-color);
 }
 
 /* Classes */
 .header
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     height: 75px;
     margin: -10px;
 }
 
 .heading
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     display:flex;
     justify-content: center;
     width: 100%;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 .body
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     width: 100%;
     height: 100%;
     display:flex;
@@ -101,6 +182,14 @@ td button:active
 
 .navbar-brand
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--navbar-color);
+
     transition: all 0.1s ease-in-out;
     display: inline-flex;
     text-decoration: none;
@@ -110,27 +199,48 @@ td button:active
 
 .navbar-brand:hover
 {
-    background-color: #4eafcd;
+    background-color: var(--hover-color);
 }
 
 .user-navbar
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--navbar-color);
+
     display: flex;
     flex-direction: row;
     align-items: center;
     width: 100%;
-    background-color: #57cff4;
-
 }
 
 .admin-navbar
 {
-    background-color: #57cff4;
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--navbar-color);
+
     width: 100%;
 }
 
 .dropdown
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--navbar-color);
+
     display:block;
     position: relative;
     float: left;
@@ -139,6 +249,14 @@ td button:active
 
 .dropdown-button
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--navbar-color);
+
     transition: all 0.1s ease-in-out;
     border: none;
     outline: none;
@@ -146,21 +264,27 @@ td button:active
     overflow: hidden;
     text-decoration: none;
     text-align: center;
-    width: 150px;
+    width: fit-content;
     height:75px;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 .dropdown-button:hover
 {
-    background-color: #4eafcd;
+    background-color: var(--hover-color);
 }
 
 .dropdown-content
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--dropdown-color);
+
     display: none;
     position: absolute;
-    background-color: #f9f9f9;
     min-width: 160px;
     box-shadow: 0px 8px 16px 0px #00000033;
     z-index: 1;
@@ -168,9 +292,16 @@ td button:active
 
 .dropdown-content a 
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--dropdown-color);
+
     transition: all 0.1s ease-in-out;
     float: none;
-    color: #000000;
     padding: 12px 16px;
     text-decoration: none;
     display: block;
@@ -179,16 +310,27 @@ td button:active
 
 .dropdown-content a:hover 
 {
-    background-color: #ddd;
+    background-color: var(--dropdown-hover-color);
 }
 
 .dropdown:hover .dropdown-content 
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--dropdown-hover-color);
+
     display: block;
 }
 
 .settings-button
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+
     transition: all 0.1s ease-in-out;
     display: block;
     float: left;
@@ -198,8 +340,13 @@ td button:active
 
 .settings-button a
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     text-decoration: none;
-    font-size: 16px;
     display: flex;
     justify-content: center;
     height: 100%;
@@ -209,28 +356,65 @@ td button:active
 
 .settings-button:hover
 {
-    background-color: #4eafcd;
+    background-color: var(--hover-color);
+}
+
+.settings-container {
+    width: 650px;
+    height: 920px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.settings-container form {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    overflow-y: auto;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    letter-spacing: normal;
+}
+
+.settings-container fieldset {
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.settings-container fieldset input
+{
+    margin-bottom: 10px;
+}
+
+.settings-container fieldset select
+{
+    margin: 0 0 10px 0;
 }
 
 .navbar-button
 {
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--navbar-color);
+
     transition: all 0.1s ease-in-out;
     float: left;
     height:75px;
     padding: 0 20px;
-    background-color: #57cff4;
     align-items: center;
     display: inline-flex;
     text-decoration: none;
-    color: #000000;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-
 }
 
 .navbar-button:hover
 {
-    background-color: #4eafcd;
+    background-color: var(--hover-color);
 }
 
 .visible
@@ -253,7 +437,12 @@ td button:active
 
 .login-form
 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+    
     width: fit-content;
     display: block;
     margin: 0 auto;
@@ -261,7 +450,12 @@ td button:active
 
 .register-form
 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
     width: fit-content;
     display: block;
     margin: 0 auto;
