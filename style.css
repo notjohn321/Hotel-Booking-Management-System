@@ -409,7 +409,7 @@ body
     padding: 0 20px;
     align-items: center;
     display: inline-flex;
-    text-decoration: none;
+    text-decoration: none; 
 }
 
 .navbar-button:hover
