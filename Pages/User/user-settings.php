@@ -1,3 +1,14 @@
+<?php
+    //Checks if the user is logged in by checking if a session is set.
+    session_start();
+    if(!isset($_SESSION['username']))
+    {
+        echo "Works";
+        header("location: ../../index.php");
+        exit();
+    }
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,29 +16,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../../style.css">
     <script src="../../accessibility.js" defer></script>
-    <title>Document</title>
+    <title>Settings</title>
 </head>
 <body>
-    <div class="header">
-        <!-- Branding -->
-        <a class="navbar-brand navbar-button" href="../../index.html">S&M Hotel Management</a>
+    <?php
+    require_once("../../Database/databaseFunctions.php");
+    if(isset($_POST['logoutUser']))
+    {
+        //clear the session
+        session_unset();
+        session_destroy();
+        echo "Works";
+        header("location: ../../index.php");
+        exit();
+    }
+    else if(isset($_POST['deleteUser']))
+    {
+        //confirming that the user wants to delete their account
+        echo '<script language="javascript">';
+        echo 'if(confirm("Are you sure you want to delete your account? This action cannot be undone."))';
+        echo '{ window.location.href = "../Objects/delete-user.php"; }';
+        echo '</script>';
+    }
+    ?>
 
-        <!-- User Navbar -->
-        <div class="user-navbar visible overlapping">
-            <!-- Reservations -->
-            <div class="dropdown"> 
-                <button class="dropdown-button">Reservations</button>
-                <div class="dropdown-content">
-                    <a href="user-book-reservations.html">Book New Reservation</a>
-                    <a href="user-show-reservations.html">Show Reservations</a>
-                </div>
-            </div>
-            <!-- Settings -->
-            <div class="settings-button">
-                <a href="user-settings.html">⚙️</a>
-            </div>
-        </div>
-    </div>
+    <div id="header"> </div>
 
     <div class="heading">
         <h1> Accessibility Settings </h1>
@@ -100,7 +113,33 @@
 
     <div class="body">
         <button type="button" id="reset-settings" class="form-button"> Reset Accessibility Settings </button>
+        
+        <form method="post">
+            <button type="submit" id="settings-logout-button" class="form-button" name="logoutUser"> Logout </button>
+        </form>
+
+        <form method="post">
+            <button type="submit" id="delete-account-button" class="form-button delete-account-button" name="deleteUser"> Delete Account </button>
+        </form>
     </div>
 
+
+    <script>
+        function loadHTML(url, elementID)
+        {
+            fetch(url)
+
+                .then(response => response.text())
+
+                .then(data => 
+                {
+                    document.getElementById(elementID).innerHTML = data;
+                }) 
+
+                .catch(error => console.error('Error loading HTML:', error));
+        }
+
+        loadHTML('/Hotel-Booking-Management-System/Pages/Objects/navbar.php', 'header');
+    </script>
 </body>
 </html>

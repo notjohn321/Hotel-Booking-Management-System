@@ -136,21 +136,10 @@ td button:active
 body
 {
     background-color: var(--background-color);
+    overflow-x:hidden;
 }
 
 /* Classes */
-.header
-{
-    font-size: var(--font-size);
-    font-weight: var(--text-weight);
-    letter-spacing: var(--spacing);
-    font-family: var(--font-family);
-    color: var(--text-color);
-
-    height: 75px;
-    margin: -10px;
-}
-
 .heading
 {
     font-size: var(--font-size);
@@ -361,7 +350,7 @@ body
 
 .settings-container {
     width: 650px;
-    height: 920px;
+    height: 1000px;
     margin: 20px auto;
     display: flex;
     justify-content: center;
@@ -415,6 +404,20 @@ body
 .navbar-button:hover
 {
     background-color: var(--hover-color);
+}
+
+.warning
+{
+    display: block;
+    background-color: #ff0000;
+    color: #ffffff;
+    border:none;
+    outline:none;
+    padding: 5px;
+    font-family: var(--font-family);
+    margin: -12px 0 0 -10px;
+    width: 3000px;
+    box-sizing: border-box;
 }
 
 .visible
@@ -493,6 +496,50 @@ body
     box-shadow: 0 3px 8px #0000000f, 0 0 0 1.5px #7a757559;
 }
 
+.form-checkbox-input
+{
+    position: relative;
+    display: block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #808080;
+    content: "";
+    background: #FFF;
+    margin: 20px 0 20px 5px;
+}
+
+.form-dropdown
+{
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    width: 342px;
+    max-width: 100%;
+    padding: 10px 20px;
+    background-color: var(--dropdown-color);
+    border: 2.5px solid #d1d5db;
+    border-radius: 11px;
+    box-shadow: 0 3px 8px #0000000f;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.form-dropdown:focus
+{
+    outline: none;
+    border-color: var(--hover-color);
+    box-shadow: 0 3px 8px #0000000f;
+}
+
+.form-dropdown option
+{
+    background-color: var(--dropdown-color);
+    color: var(--text-color);
+}
+
 .form-button
 {
     display: inline-flex;
@@ -523,9 +570,57 @@ body
     background: #c4c2be;
 }
 
+.delete-account-button
+{
+    background-color: #ff4d4d;
+}
+
+.delete-account-button:hover
+{
+    background-color: #e60000;
+}
+
+.delete-account-button:active
+{
+    background-color: #b30000;
+}
+
+.account-deleted-warning
+{
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+}
+
 /* IDs */
+#header
+{
+    font-size: var(--font-size);
+    font-weight: var(--text-weight);
+    letter-spacing: var(--spacing);
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    position: relative;
+    width:inherit;
+    height: 75px;
+    margin: -8px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#logout-button
+{
+    margin-top: 20px;
+    margin-left: 125px;
+}
+
 #outer
 {
     position: relative;
 }
+
+
 

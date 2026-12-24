@@ -5,11 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="..\style.css">
     <script src="../accessibility.js" defer></script>
-    <title>Document</title>
+    <title>Login</title>
 </head>
 <body>
+    <?php
+    require_once("../Database/databaseFunctions.php");
+    if(isset($_POST['loginUser']))
+    {
+        if(confirmUserDetails(username: $_POST['username'], password: $_POST['password']))
+        {
+            session_start();
+            $_SESSION['username'] = $_POST['username'];
+            $_SESSION['admin'] = checkIfAdmin(username: $_POST['username']);
+
+            header("location: main.php");
+            exit();
+        }
+    }
+    ?>
+
     <div class="body">
-        <form class="login-form" action="\submit_form" method="post">
+        <form class="login-form" method="post">
             <fieldset>
                 <legend>Login</legend>
 
@@ -19,11 +35,14 @@
                 <label class="form-label" for="password">Password:</label>
                 <input class="form-text-input" type="password" id="login-password-input" name="password">
 
-                <input class="form-button" type="submit">
+                <input class="form-button" type="submit" name="loginUser">
             </fieldset>
         </form>
 
-        <a href="register.html">Don't have an account? Register here.</a>
+    </div>
+
+    <div class="body">
+        <a href="..\index.php">Don't have an account? Register here.</a>
     </div>
 
 </body>
